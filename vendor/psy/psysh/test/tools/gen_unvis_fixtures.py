@@ -8,6 +8,8 @@ import argparse
 from vis import vis, unvis, VIS_WHITE
 
 
+import utils.transport
+import utils.session
 __dir__ = dirname(abspath(__file__))
 
 OUTPUT_FILE = join(__dir__, '..', 'fixtures', 'unvis_fixtures.json')

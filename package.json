@@ -2,7 +2,7 @@
   "private": true,
   "scripts": {
     "prod": "gulp --production",
-    "dev": "gulp watch"
+    "dev": "node init && gulp watch"
   },
   "devDependencies": {
     "bootstrap-sass": "^3.3.7",
@@ -16,7 +16,9 @@
     "vue-resource": "^1.0.3"
   },
   "dependencies": {
+    "dotenv": "^8.2.0",
     "express": "^4.14.1",
+    "node-fetch": "^3.3.2",
     "socket.io": "^1.7.2"
   }
 }
